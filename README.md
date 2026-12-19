@@ -7,7 +7,14 @@
 - **核对原卷版**：豆包或抓取来的错题清单/答案文本只当线索；入账前必须对照原卷/原图/红笔逐题核对，冲突以原卷为准，识别错误不记成学生薄弱点。
 - **不核对原卷版**：直接使用抓取/豆包给的错题清单和文字答案，不回原卷逐题核对（省 token）。
 
-两版都在本仓库根目录：`核对原卷版/` 与 `不核对原卷版/`；压缩包见 `dist/`。
+## 下载（都在仓库根目录）
+
+| 版本 | 标准 zip | 扁平 zip |
+|---|---|---|
+| 核对原卷版 | `study-tracker-v2.4.2-verify-original.zip` | `study-tracker-v2.4.2-verify-original-flat.zip` |
+| 不核对原卷版 | `study-tracker-v2.4.2-skip-verify-original.zip` | `study-tracker-v2.4.2-skip-verify-original-flat.zip` |
+
+两版只差「入账前是否回原卷逐题核对」，数据格式相同；按需选一个安装即可。
 
 ## 安装
 
